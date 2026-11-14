@@ -19,14 +19,15 @@
   <a href="LICENSE"><img alt="Licence: AGPL-3.0" src="https://img.shields.io/badge/licence-AGPL--3.0-FF2D55"></a>
   <img alt="Node.js 22.13 or newer" src="https://img.shields.io/badge/node-%E2%89%A522.13-339933?logo=nodedotjs&logoColor=white">
   <img alt="Zero dependencies" src="https://img.shields.io/badge/dependencies-0-34C759">
-  <img alt="iPhone app coming soon" src="https://img.shields.io/badge/iPhone%20app-coming%20soon-000?logo=apple&logoColor=white">
+  <a href="https://testflight.apple.com/join/REbwpe6V"><img alt="iPhone app: public beta on TestFlight" src="https://img.shields.io/badge/iPhone%20app-TestFlight%20beta-0D96F6?logo=apple&logoColor=white"></a>
 </p>
 
 <p align="center">
   <a href="https://nesthealth.soam.uk">Website</a> ·
   <a href="https://nesthealth.soam.uk/docs">Documentation</a> ·
   <a href="https://hub.docker.com/r/hansford909/nesthealth-server">Docker Hub</a> ·
-  <a href="https://nesthealth.soam.uk/support">Support</a>
+  <a href="https://nesthealth.soam.uk/support">Support</a> ·
+  <a href="https://testflight.apple.com/join/REbwpe6V">iPhone app (TestFlight beta)</a>
 </p>
 
 ---
@@ -125,6 +126,8 @@ docker compose up -d --build
 
 ## Connecting the iPhone app
 
+The iPhone app is in public beta: open [the TestFlight link](https://testflight.apple.com/join/REbwpe6V) on your iPhone and install Apple's free TestFlight app when asked.
+
 1. In NestHealth on iPhone, choose **Share with the family**. If you've been using *Just this iPhone*, go to **Settings → Data → Connect to a Home Server** instead, and your records can be copied across.
 2. Enter the server's address including the port, such as `http://192.168.1.20:8080`, or its HTTPS address.
 3. Sign in with your account.
@@ -136,6 +139,7 @@ The app works fully on its own too ("Just this iPhone"), with no server or accou
 | Shared records and sign-in | ✅ |
 | Reminders when a dose can be given again (scheduled on each iPhone) | ✅ |
 | Home Screen and Lock Screen widgets, and the Lock Screen countdown | ✅ |
+| Siri, Shortcuts, the Quick Log widget and Control Centre buttons | ✅ |
 | Instant alerts in the iPhone app when *another* parent logs a dose or fever | ❌ Use Web Push or a webhook such as ntfy |
 | Passkeys in the iPhone app | ❌ Sign in with your password; passkeys work in the web app |
 
